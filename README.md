@@ -52,7 +52,7 @@ E_{ij} = 2\sum_{ab} \frac{(ai|bj) (ia|jb)}{e_i + e_j - e_a - e_b}
 $$
 
 The exchange term is dropped as it decays to zero for distant pairs.
-The relevent function is `dlno.mp2.multipole_order`.
+The relevent function is `dlno.mp2.pair_energy_multipole`.
 >**Note:** In the code, $E_{ij}$ is multiplied by 2, because the total energy is computed by summing over $i$ and $j$, and $E_{ij}$ is used to determine the strong pairs to keep for local MP2 calculations ($|E_{ij}|$ > `DLNO.pair_energy_thr`; default `1e-4`).
 
 * For each LMO, its **extended domain** is defined as the union of the BP domains of its strong pair partners (including itself). Similarly, the **extended primary domain (EP domain)** is the union of their primary domains.
