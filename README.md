@@ -2,6 +2,7 @@
 
 ![Build Status](https://github.com/fishjojo/dlno/actions/workflows/ci.yml/badge.svg?branch=master)
 [![codecov](https://codecov.io/github/fishjojo/dlno/graph/badge.svg?token=Z0HUZOXFO7)](https://codecov.io/github/fishjojo/dlno)
+[![DOI](https://zenodo.org/badge/github/812855334.svg)](https://doi.org/10.5281/zenodo.25644965)
 
 The `dlno` package implements the (spin-restricted) local MP2 method,
 which largely follows the implementation of
